@@ -1,0 +1,106 @@
+[
+ {
+  "species": "apatosaurus",
+  "size_m": [
+   2.37,
+   4.93,
+   21.0
+  ],
+  "factor": 0.4222,
+  "animations": 6,
+  "materials": 2,
+  "out_kb": 363.3,
+  "log": [
+   "Material -> #6d7264 (main)",
+   "Brown -> #41473b (dorsal)"
+  ]
+ },
+ {
+  "species": "parasaurolophus",
+  "size_m": [
+   1.48,
+   4.55,
+   9.5
+  ],
+  "factor": 0.7611,
+  "animations": 6,
+  "materials": 4,
+  "out_kb": 275.6,
+  "log": [
+   "LightYellow -> #b3874a (accent)",
+   "Green -> #616b4c (main)",
+   "LightGreen -> #9aa07a (belly)",
+   "Red -> #e8e2d0 (horn)"
+  ]
+ },
+ {
+  "species": "stegosaurus",
+  "size_m": [
+   1.84,
+   4.14,
+   9.0
+  ],
+  "factor": 0.3904,
+  "animations": 6,
+  "materials": 3,
+  "out_kb": 404.2,
+  "log": [
+   "LightBrown -> #6b5c46 (main)",
+   "DarkBrown -> #3b3327 (dorsal)",
+   "Brown -> #8a4a33 (accent)"
+  ]
+ },
+ {
+  "species": "t_rex",
+  "size_m": [
+   3.15,
+   6.04,
+   12.3
+  ],
+  "factor": 0.3964,
+  "animations": 6,
+  "materials": 5,
+  "out_kb": 319.8,
+  "log": [
+   "LightYellow -> #b6a884 (belly)",
+   "LightGreen -> #5c5a3e (main)",
+   "Green -> #33321f (dorsal)",
+   "Black -> #efe7d2 (horn)",
+   "Red -> #5e2b2b (mouth)"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "size_m": [
+   2.59,
+   4.17,
+   9.0
+  ],
+  "factor": 0.4425,
+  "animations": 6,
+  "materials": 3,
+  "out_kb": 294.1,
+  "log": [
+   "LightBrown -> #5f5d46 (main)",
+   "Purple -> #33342b (dorsal)",
+   "Brown -> #c9bd9b (horn)"
+  ]
+ },
+ {
+  "species": "velociraptor",
+  "size_m": [
+   0.48,
+   1.0,
+   2.4
+  ],
+  "factor": 0.1808,
+  "animations": 6,
+  "materials": 3,
+  "out_kb": 270.7,
+  "log": [
+   "LightBrown -> #5a6b78 (main)",
+   "Brown -> #2e3a45 (dorsal)",
+   "Black -> #e8e2d0 (horn)"
+  ]
+ }
+]
