@@ -56,6 +56,12 @@ Palettes, target lengths and panorama presets are plain dicts at the top of
 
 ## In Delightex
 
+`docs/COBLOCKS-RECIPES.md` — CoBlocks recipes for the scene: non-sliding walk cycles,
+keyboard walk with camera handling, the raptor pack that follows the player (three anchors
+parented to the player, speed ramp, lunge, disengage), camera triggers with a shot list,
+a cinematic intro, an ambient herd, and a table of the CoBlocks traps that cost the most
+time.
+
 See `docs/DELIGHTEX-STEPS.md`. Short version: project → *Upload → 3D model* for each
 `.glb`; *Upload → 360 image* for a panorama, then set it as the environment; place the
 ground patch first so the dinosaurs have something to stand on.
