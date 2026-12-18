@@ -204,7 +204,7 @@ def process(stem: str) -> dict:
     apply_scale(gltf, factor)
 
     gltf.setdefault("asset", {})["generator"] = (
-        "jurassic-pass (delightex-cretaceous-3d kit)"
+        "jurassic-pass (cretaceous-kit)"
     )
     gltf["asset"]["copyright"] = (
         "Source model Quaternius (CC0 1.0, poly.pizza) - retinted & rescaled"
